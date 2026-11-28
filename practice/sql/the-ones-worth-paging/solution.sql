@@ -1,0 +1,10 @@
+SELECT
+  log_level,
+  COUNT(*) AS total_count
+FROM server_logs
+WHERE log_level IN (
+  'ERROR',
+  'WARN'
+  )
+GROUP BY log_level
+ORDER BY log_level
