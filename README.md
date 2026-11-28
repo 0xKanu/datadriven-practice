@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/marble_lion_4855), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Easy | 2026-06-22 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-04-29 |
 
 <!-- datadriven:index:end -->
