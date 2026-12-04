@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/marble_lion_4855), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-07-11 |
-| [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-06-22 |
+| [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Hard | 2026-06-22 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Easy | 2026-06-22 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-04-29 |
 
